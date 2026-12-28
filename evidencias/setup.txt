@@ -1,0 +1,9 @@
+.                                                                        [100%]
+==================================== PASSES ====================================
+______________________ test_arranque_y_lecturas_del_banco ______________________
+----------------------------- Captured stdout call -----------------------------
+Placa: aarch64
+Escenario: 1 nM, semilla 42
+Disparo 1, DAC (2048, 2048): ADC (33136, 32934)
+Disparo 2, DAC (0, 0): ADC (32769, 32770)
+1 passed in 0.86s
