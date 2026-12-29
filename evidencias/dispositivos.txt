@@ -1,0 +1,5 @@
+lrwxrwxrwx    1        46 trigger -> /sys/bus/platform/devices/47f04000.trigger/raw
+lrwxrwxrwx    1        42 adc1 -> /sys/bus/platform/devices/47f03000.adc/raw
+lrwxrwxrwx    1        42 adc0 -> /sys/bus/platform/devices/47f02000.adc/raw
+lrwxrwxrwx    1        42 dac1 -> /sys/bus/platform/devices/47f01000.dac/raw
+lrwxrwxrwx    1        42 dac0 -> /sys/bus/platform/devices/47f00000.dac/raw

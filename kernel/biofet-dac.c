@@ -20,7 +20,12 @@ static ssize_t raw_store(struct device *dev, struct device_attribute *attr,
 	if (err)
 		return err;
 	/* P6. Validar los 12 bits y escribir el código en el registro de esta instancia. */
-	return -EOPNOTSUPP;
+	if (code > 4095)
+		return -EINVAL;
+
+	void __iomem *reg = dev_get_drvdata(dev);
+	writel(code, reg);
+	return count;
 }
 static DEVICE_ATTR_RW(raw);
 

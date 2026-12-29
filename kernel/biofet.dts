@@ -11,11 +11,21 @@
                 reg = <0 0x47f00000 0 0x1000>;
             };
             /* P6. Describir ahora el canal 1 con el mismo driver y su propia página. */
+            /* DAC1 */
+            dac@47f01000 {
+                compatible = "sea,biofet-dac";
+                reg = <0 0x47f01000 0 0x1000>;
+            };
             adc@47f02000 {
                 compatible = "sea,biofet-adc";
                 reg = <0 0x47f02000 0 0x1000>;
             };
             /* P6. Describir ahora el canal 1 con el mismo driver y su propia página. */
+            /* ADC1 */
+            adc@47f03000 {
+                compatible = "sea,biofet-adc";
+                reg = <0 0x47f03000 0 0x1000>;
+            };
             trigger@47f04000 {
                 compatible = "sea,biofet-trigger";
                 reg = <0 0x47f04000 0 0x1000>;

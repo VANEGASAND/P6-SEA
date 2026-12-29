@@ -7,7 +7,9 @@
 static ssize_t raw_show(struct device *dev, struct device_attribute *attr, char *buf)
 {
 	/* P6. Recuperar la base de esta instancia y devolver el registro en decimal. */
-	return -EOPNOTSUPP;
+	void __iomem *reg = dev_get_drvdata(dev);
+	//return -EOPNOTSUPP;
+	return sysfs_emit(buf, "%u\n", readl(reg));
 }
 static DEVICE_ATTR_RO(raw);
 
@@ -21,6 +23,7 @@ static int biofet_adc_probe(struct platform_device *pdev)
 	if (IS_ERR(reg))
 		return PTR_ERR(reg);
 	/* P6. Asociar la base mapeada con esta instancia antes de publicar raw. */
+	platform_set_drvdata(pdev, reg);
 	return devm_device_add_group(&pdev->dev, &biofet_group);
 }
 
