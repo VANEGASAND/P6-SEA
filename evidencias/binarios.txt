@@ -1,0 +1,2 @@
+proyecto_sea/build-native/biofet-adquirir: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=1901db33c59fc7bfefd4b72c0cbf32c71b9bbfcd, for GNU/Linux 3.2.0, with debug_info, not stripped
+proyecto_sea/build-arm/biofet-adquirir:    ELF 64-bit LSB executable, ARM aarch64, version 1 (GNU/Linux), statically linked, BuildID[sha1]=ff889fba6b5ccea0d7db1d001ba270a5c380539d, for GNU/Linux 3.7.0, with debug_info, not stripped

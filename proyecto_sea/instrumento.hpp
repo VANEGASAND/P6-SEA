@@ -23,6 +23,7 @@ public:
 
 private:
     // P6: declarad el atributo que conserva la ruta de los dispositivos.
+    std::string ruta_;
 };
 
 void escribir(const std::string& ruta, int valor);
